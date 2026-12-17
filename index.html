@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2027 未來科技論壇 | Future Tech Forum</title>
+    <style>
+      html { scroll-behavior: smooth; }
+      .hero-section {
+        min-height: 100vh;
+        background: linear-gradient(rgba(10, 25, 47, 0.78), rgba(10, 25, 47, 0.88)),
+          url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      }
+      section { scroll-margin-top: 70px; }
+    </style>
+  </head>
+  <body>
+    <!-- 1. 標題及導覽列 -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#hero">
+          <i class="bi bi-cpu me-2 text-info"></i>2027 未來科技論壇
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#agenda">議程</a></li>
+            <li class="nav-item"><a class="nav-link" href="#speakers">講者</a></li>
+            <li class="nav-item"><a class="nav-link" href="#info">活動資訊</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">聯絡我們</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. 開頭區：滿版主視覺 -->
+    <header id="hero" class="hero-section d-flex align-items-center text-white text-center">
+      <div class="container">
+        <p class="text-info fw-semibold letter-spacing-2 mb-2">2027 年 1 月 15 日｜高雄展覽館</p>
+        <h1 class="display-3 fw-bold mb-4">2027 未來科技論壇</h1>
+        <p class="lead mb-5 mx-auto" style="max-width: 680px;">
+          探索生成式 AI、量子運算與綠色科技的下一波浪潮，與全球頂尖創新者一同定義未來十年。
+        </p>
+        <a href="#contact" class="btn btn-info btn-lg px-5 py-3 fw-bold rounded-pill shadow">
+          立即報名參加 <i class="bi bi-arrow-right ms-2"></i>
+        </a>
+      </div>
+    </header>
+
+    <!-- 3. Agenda (議程區) -->
+    <section id="agenda" class="py-5 bg-light">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold mb-2">論壇議程</h2>
+        <p class="text-center text-muted mb-5">Agenda</p>
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="list-group shadow-sm">
+              <div class="list-group-item p-4">
+                <div class="d-flex justify-content-between flex-wrap">
+                  <span class="badge bg-primary mb-2">09:00 - 09:30</span>
+                  <small class="text-muted">報到區</small>
+                </div>
+                <h5 class="fw-bold mb-1">與會者報到與交流茶敘</h5>
+                <p class="text-muted mb-0">領取識別證與論壇手冊，自由交流。</p>
+              </div>
+              <div class="list-group-item p-4">
+                <div class="d-flex justify-content-between flex-wrap">
+                  <span class="badge bg-info text-dark mb-2">09:30 - 11:00</span>
+                  <small class="text-muted">主會議廳 A</small>
+                </div>
+                <h5 class="fw-bold mb-1">主題演講：生成式 AI 的企業落地實戰</h5>
+                <p class="text-muted mb-0">講者：陳柏宇（台灣 AI 研究院 院長）</p>
+              </div>
+              <div class="list-group-item p-4">
+                <div class="d-flex justify-content-between flex-wrap">
+                  <span class="badge bg-info text-dark mb-2">11:15 - 12:30</span>
+                  <small class="text-muted">主會議廳 A</small>
+                </div>
+                <h5 class="fw-bold mb-1">專題座談：量子運算與資安新挑戰</h5>
+                <p class="text-muted mb-0">講者：林思妤（量子科技實驗室 首席科學家）</p>
+              </div>
+              <div class="list-group-item p-4">
+                <div class="d-flex justify-content-between flex-wrap">
+                  <span class="badge bg-secondary mb-2">14:00 - 16:00</span>
+                  <small class="text-muted">分組論壇 B</small>
+                </div>
+                <h5 class="fw-bold mb-1">工作坊：綠色科技與永續智慧城市</h5>
+                <p class="text-muted mb-0">講者：張志明（綠能創新聯盟 執行長）</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Speakers (講者區) -->
+    <section id="speakers" class="py-5">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold mb-2">重磅講者</h2>
+        <p class="text-center text-muted mb-5">Speakers</p>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm text-center p-4">
+              <img src="https://i.pravatar.cc/200?img=11" class="rounded-circle mx-auto mb-3" width="120" height="120" alt="陳柏宇">
+              <h5 class="fw-bold">陳柏宇</h5>
+              <p class="text-info small fw-semibold">台灣 AI 研究院 院長</p>
+              <p class="text-muted small">專精於大型語言模型與邊緣運算，曾主導多項國家級 AI 應用計畫。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm text-center p-4">
+              <img src="https://i.pravatar.cc/200?img=47" class="rounded-circle mx-auto mb-3" width="120" height="120" alt="林思妤">
+              <h5 class="fw-bold">林思妤</h5>
+              <p class="text-info small fw-semibold">量子科技實驗室 首席科學家</p>
+              <p class="text-muted small">致力於後量子密碼學與量子感測技術，發表超過 50 篇國際期刊論文。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm text-center p-4">
+              <img src="https://i.pravatar.cc/200?img=12" class="rounded-circle mx-auto mb-3" width="120" height="120" alt="張志明">
+              <h5 class="fw-bold">張志明</h5>
+              <p class="text-info small fw-semibold">綠能創新聯盟 執行長</p>
+              <p class="text-muted small">長期推動智慧電網與淨零轉型，協助多家科技大廠達成 RE100 目標。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 活動資訊區 -->
+    <section id="info" class="py-5 bg-light">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold mb-2">活動資訊</h2>
+        <p class="text-center text-muted mb-5">Event Information</p>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <i class="bi bi-geo-alt-fill text-info fs-1 mb-3"></i>
+              <h5 class="fw-bold">地理位置</h5>
+              <p class="text-muted mb-0">高雄展覽館（高雄市前鎮區成功二路 39 號）<br>主會議廳位於 3 樓，報到處設於 1 樓大廳。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <i class="bi bi-train-front-fill text-info fs-1 mb-3"></i>
+              <h5 class="fw-bold">交通方式</h5>
+              <p class="text-muted mb-0"><strong>捷運：</strong>紅線「三多商圈站」2 號出口步行約 10 分鐘。<br><strong>輕軌：</strong>「高雄展覽館站」下車即達。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <i class="bi bi-building-fill text-info fs-1 mb-3"></i>
+              <h5 class="fw-bold">住宿優惠</h5>
+              <p class="text-muted mb-0">憑論壇報名信件入住合作飯店（高雄洲際酒店、和逸飯店），享 <strong>85 折優惠</strong>與免費早餐。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact (連絡表單) -->
+    <section id="contact" class="py-5">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold mb-2">聯絡我們</h2>
+        <p class="text-center text-muted mb-5">有任何問題或報名需求，歡迎填寫表單</p>
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <form class="card border-0 shadow-sm p-4" onsubmit="event.preventDefault(); alert('已收到您的訊息，我們將盡快與您聯繫！');">
+              <div class="mb-3">
+                <label class="form-label fw-semibold">姓名</label>
+                <input type="text" class="form-control" placeholder="請輸入您的姓名" required />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">電子信箱</label>
+                <input type="email" class="form-control" placeholder="example@mail.com" required />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">詢問內容 / 報名場次</label>
+                <textarea class="form-control" rows="4" placeholder="請輸入您的訊息..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-info w-100 fw-bold py-2">送出訊息</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 頁尾設計 -->
+    <footer class="bg-dark text-white text-center py-4">
+      <div class="container">
+        <p class="mb-1 fw-semibold">2027 未來科技論壇 Future Tech Forum</p>
+        <p class="small text-secondary mb-0">&copy; 2027 Future Tech Forum. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
